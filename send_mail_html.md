@@ -98,3 +98,10 @@ echo "Content-Type: text/html"
 #cat  $data_dir/Mail.txt <<EOF) | /usr/sbin/sendmail  -t `echo "${MAILTO}"`
 cat  $data_dir/Mail1.txt <<EOF) | /usr/sbin/sendmail  -t "abc@gmail.com"
 EOF
+### sample file ## 
+EADP__PosTranDtl LDM_PosTranDtl_Table_Delete_Load 09:00 10:00 EADP_HEAD
+EADP_PosTranDtl LDM_KMT_PosTranDtl_Table_Delete_Load 09:30 10:30 EADP
+EADP_SEARSPTD LDM_EADP_PTD_Materialized_Table 09:00 10:00 EADP
+EADP__PTD LDM_EADP_KMT_PTD_Materialized_Table 09:00 10:00 EADP
+EADP__Summary EADP_SRS_DlyLocnG1_Summary 11:00 11:45 EADP
+EADP__Summary EADP_KMT_DlyLocnG1_Summ_Insert 11:00 11:45 EADP
